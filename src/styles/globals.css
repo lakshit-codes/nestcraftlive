@@ -1,0 +1,142 @@
+:root {
+  --bs-bg: #f7f2e9;
+  --bs-surface: #eee7da;
+  --bs-primary: #211c16;
+  --bs-accent: #92754d;
+  --bs-muted: #807669;
+  
+  /* Additional tokens from Quick Reference sheet */
+  --bs-primary-foreground: #fafafa;
+  --bs-secondary: #98c45f;
+  --bs-secondary-foreground: #343434;
+  --bs-dark: #063a1d;
+  --bs-destructive: #ef4444;
+  --bs-border: #ebebeb;
+  --bs-input: #ebebeb;
+  --bs-ring: #b3b3b3;
+}
+
+/* Layout support values mapped onto clean design structures */
+.bs-bg {
+  background-color: var(--bs-bg);
+}
+.bs-surface {
+  background-color: var(--bs-surface);
+}
+.bs-primary-bg {
+  background-color: var(--bs-primary);
+}
+.bs-accent-bg {
+  background-color: var(--bs-accent);
+}
+.bs-muted-bg {
+  background-color: var(--bs-muted);
+}
+.bs-secondary-bg {
+  background-color: var(--bs-secondary);
+}
+.bs-dark-bg {
+  background-color: var(--bs-dark);
+}
+
+/* Text treatments */
+.bs-primary-text {
+  color: var(--bs-primary);
+}
+.bs-accent-text {
+  color: var(--bs-accent);
+}
+.bs-muted-text {
+  color: var(--bs-muted);
+}
+.bs-primary-fg-text {
+  color: var(--bs-primary-foreground);
+}
+.bs-secondary-text {
+  color: var(--bs-secondary);
+}
+.bs-destructive-text {
+  color: var(--bs-destructive);
+}
+
+/* Typography styles */
+.bs-font-sans {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+.bs-font-serif {
+  font-family: 'Playfair Display', serif;
+}
+.bs-font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Font weight classes */
+.bs-font-bold {
+  font-weight: 700;
+}
+.bs-font-semibold {
+  font-weight: 600;
+}
+.bs-font-medium {
+  font-weight: 500;
+}
+.bs-font-normal {
+  font-weight: 400;
+}
+.bs-font-light {
+  font-weight: 300;
+}
+
+/* Borders */
+.bs-border {
+  border: 1px solid var(--bs-accent);
+}
+.bs-border-subtle {
+  border: 1px solid var(--bs-border);
+}
+.bs-border-primary {
+  border: 1px solid var(--bs-primary);
+}
+.bs-border-t {
+  border-top: 1px solid var(--bs-border);
+}
+.bs-border-b {
+  border-bottom: 1px solid var(--bs-border);
+}
+.bs-border-accent {
+  border-color: var(--bs-accent);
+}
+
+/* Rounded corners */
+.bs-rounded {
+  border-radius: 4px;
+}
+.bs-rounded-md {
+  border-radius: 8px;
+}
+.bs-rounded-lg {
+  border-radius: 16px;
+}
+.bs-rounded-full {
+  border-radius: 9999px;
+}
+
+/* Shadows */
+.bs-shadow {
+  box-shadow: 0 4px 20px -2px rgba(33, 28, 22, 0.06);
+}
+.bs-shadow-lg {
+  box-shadow: 0 12px 32px -4px rgba(33, 28, 22, 0.1);
+}
+.bs-shadow-sm {
+  box-shadow: 0 1px 3px rgba(33, 28, 22, 0.05);
+}
+.bs-shadow-inset {
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.04);
+}
+
+/* Smooth Focus rings */
+.bs-ring-focus:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--bs-bg), 0 0 0 4px var(--bs-accent);
+}

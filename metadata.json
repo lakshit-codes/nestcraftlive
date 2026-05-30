@@ -1,0 +1,6 @@
+{
+  "name": "Nestcraft Living",
+  "description": "Premium luxury furniture e-commerce platform and material configurator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
